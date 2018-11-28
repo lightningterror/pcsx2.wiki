@@ -1,4 +1,4 @@
-PS_OUTPUT ps_main11(PS_INPUT input) // triangular
+`PS_OUTPUT ps_main11(PS_INPUT input) // triangular
 {
 	PS_OUTPUT output;
 
@@ -62,3 +62,4 @@ float ps_main16(PS_INPUT input) : SV_Depth
     float4 color = trunc(sample_c(input.t) * (float4)255.0 / float4(8.0f, 8.0f, 8.0f, 128.0f));
 	return dot(float4(color), bitSh);
 }
+`
